@@ -1,0 +1,159 @@
+{
+  "best_model": "Logistic Regression",
+  "best_params": {
+    "C": 1,
+    "class_weight": null
+  },
+  "comparison": {
+    "Logistic Regression": {
+      "Accuracy": 0.7395017793594306,
+      "Precision": 0.5053571428571428,
+      "Recall": 0.760752688172043,
+      "F1": 0.6072961373390557,
+      "ROC-AUC": 0.8416723917184523,
+      "ConfusionMatrix": [
+        [
+          756,
+          277
+        ],
+        [
+          89,
+          283
+        ]
+      ]
+    },
+    "Random Forest": {
+      "Accuracy": 0.7786476868327402,
+      "Precision": 0.6177606177606177,
+      "Recall": 0.43010752688172044,
+      "F1": 0.5071315372424723,
+      "ROC-AUC": 0.8114272033642485,
+      "ConfusionMatrix": [
+        [
+          934,
+          99
+        ],
+        [
+          212,
+          160
+        ]
+      ]
+    },
+    "Gradient Boosting": {
+      "Accuracy": 0.8,
+      "Precision": 0.657439446366782,
+      "Recall": 0.510752688172043,
+      "F1": 0.5748865355521936,
+      "ROC-AUC": 0.840075882959123,
+      "ConfusionMatrix": [
+        [
+          934,
+          99
+        ],
+        [
+          182,
+          190
+        ]
+      ]
+    },
+    "KNN": {
+      "Accuracy": 0.7444839857651245,
+      "Precision": 0.5195195195195195,
+      "Recall": 0.4650537634408602,
+      "F1": 0.4907801418439716,
+      "ROC-AUC": 0.7656176810417514,
+      "ConfusionMatrix": [
+        [
+          873,
+          160
+        ],
+        [
+          199,
+          173
+        ]
+      ]
+    }
+  },
+  "before_tuning": {
+    "Accuracy": 0.7395017793594306,
+    "Precision": 0.5053571428571428,
+    "Recall": 0.760752688172043,
+    "F1": 0.6072961373390557,
+    "ROC-AUC": 0.8416723917184523,
+    "ConfusionMatrix": [
+      [
+        756,
+        277
+      ],
+      [
+        89,
+        283
+      ]
+    ]
+  },
+  "after_tuning": {
+    "Accuracy": 0.8085409252669039,
+    "Precision": 0.6832740213523132,
+    "Recall": 0.5161290322580645,
+    "F1": 0.5880551301684533,
+    "ROC-AUC": 0.8421694303053014,
+    "ConfusionMatrix": [
+      [
+        944,
+        89
+      ],
+      [
+        180,
+        192
+      ]
+    ]
+  },
+  "final": {
+    "Accuracy": 0.8085409252669039,
+    "Precision": 0.6832740213523132,
+    "Recall": 0.5161290322580645,
+    "F1": 0.5880551301684533,
+    "ROC-AUC": 0.8421694303053014,
+    "ConfusionMatrix": [
+      [
+        944,
+        89
+      ],
+      [
+        180,
+        192
+      ]
+    ]
+  },
+  "feature_importance": {
+    "tenure": 0.152284035432866,
+    "AvgChargePerMonth": 0.08698253338746118,
+    "Contract": 0.05007676773985368,
+    "InternetService": 0.04130286564864849,
+    "TotalCharges": 0.009370608625050746,
+    "OnlineSecurity": 0.0031425329710938364,
+    "TechSupport": 0.0027560919755592606,
+    "PaymentMethod": 0.0023163039065671855,
+    "MultipleLines": 0.0017284451800268386,
+    "NumServices": 0.0013945705690701527,
+    "OnlineBackup": 0.0012779876963433078,
+    "MonthlyCharges": 0.0012712217260511416,
+    "PaperlessBilling": 0.0010018840624968384,
+    "StreamingTV": 0.0006948131030821703,
+    "StreamingMovies": 0.00019491199034031846,
+    "SeniorCitizen": 0.00012152723563279011,
+    "PhoneService": 7.832911761345152e-05,
+    "Partner": 1.665469610390158e-05,
+    "gender": -6.557786590879466e-05,
+    "DeviceProtection": -0.00010981690243465625,
+    "TenureGroup": -0.00013063527256438335,
+    "Dependents": -0.0003968501805993174
+  },
+  "model_files": {
+    "Final (tuned best)": "final_model.joblib",
+    "Logistic Regression": "Logistic_Regression.joblib",
+    "Random Forest": "Random_Forest.joblib",
+    "Gradient Boosting": "Gradient_Boosting.joblib",
+    "KNN": "KNN.joblib"
+  }
+}
